@@ -10,9 +10,9 @@ Programa de línea de comandos que simula el procesamiento de reportes de ventas
 - Ejecutar los comandos desde la carpeta raíz del proyecto.
 
 ### Ejecución con archivo de entrada:
-- Windows (PowerShell): Get-Content entrada.txt | python main.py
-- Windows (CMD): type entrada.txt | python main.py
-- Linux / Mac: python main.py < entrada.txt
+- Windows (PowerShell): Get-Content tests\entrada.txt | python main.py
+- Windows (CMD): type tests\entrada.txt | python main.py
+- Linux / Mac: python main.py < tests/entrada.txt
 
 ### Ejecución con entrada manual: python main.py
 También es posible proporcionar los datos manualmente desde la terminal. 
@@ -23,8 +23,8 @@ Después de ejecutar el comando:
   - Linux/macOS: Ctrl + D.
 
 ### Guardar la salida en un archivo:
-- En Windows (PowerShell): Get-Content entrada.txt | python main.py > salida.txt
-- En Linux/ Mac: python main.py < entrada.txt > salida.txt
+- En Windows (PowerShell): Get-Content tests\entrada.txt | python main.py > salida.txt
+- En Linux/ Mac: python main.py < tests/entrada.txt > salida.txt
 
 ## Ejemplo:
 Archivo entrada.txt:
